@@ -7,168 +7,6 @@ const CONFIG = {
 
 const PRODUCTS = [
   {
-    "id": "sheru-335446714",
-    "name": "Textil Woody &amp; Jessie",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-woody-y-jessie-20898b3273161542b817750687434911-640-0.webp",
-    "featured": false,
-    "family": "amaderado",
-    "familyLabel": "Amaderado",
-    "description": "Experimenta el encantador aroma Textil Woody &amp; Jessie. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335444399",
-    "name": "Lotso peluche Disney",
-    "category": "otros",
-    "categoryLabel": "Otros",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-lotso-saphirus-fb_1_11zon-4254fe34d7cb00631d17750682509657-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Lotso peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335444562",
-    "name": "Stitch peluche Disney",
-    "category": "otros",
-    "categoryLabel": "Otros",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-stitch-saphirus-fb_5_11zon-f25a7d403b05c055f717750682931618-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Stitch peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335444916",
-    "name": "Olaf peluche Disney",
-    "category": "otros",
-    "categoryLabel": "Otros",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-olaf-saphirus-fb_4_11zon-829b62d51489a8abb617750683676863-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Olaf peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335445086",
-    "name": "Minnie peluche Disney",
-    "category": "otros",
-    "categoryLabel": "Otros",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-minnie-saphirus-fb_3_11zon-3973ef1166e303dbf217750683913136-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Minnie peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335445194",
-    "name": "Mickey peluche Disney",
-    "category": "otros",
-    "categoryLabel": "Otros",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-mickey-saphirus-fb_2_11zon-8317a5681a118198a717750684310289-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Mickey peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335446066",
-    "name": "Textil Star Wars Darth Vader",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-darth-vader-b2e65e83c8051d302c17750685735561-640-0.webp",
-    "featured": false,
-    "family": "amaderado",
-    "familyLabel": "Amaderado",
-    "description": "Experimenta el encantador aroma Textil Star Wars Darth Vader. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335446392",
-    "name": "Textil Rayo Mcqueen",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-cars-0e6417b9346442fd0017750686736943-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Textil Rayo Mcqueen. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335446572",
-    "name": "Textil Ángel",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-angel-0a3c31be3a7a1020b417750687073740-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Textil Ángel. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
     "id": "sheru-343579335",
     "name": "Difusor spicy lemon 60ml",
     "category": "difusores",
@@ -187,53 +25,35 @@ const PRODUCTS = [
     }
   },
   {
-    "id": "sheru-335446860",
-    "name": "Textil Woody &amp; Buzz Lightyear",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
+    "id": "sheru-343579082",
+    "name": "Difusor buttermilk 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
     "price": 0,
     "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-woody-buzz-182c71a073be46e96117750687751111-640-0.webp",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-buttermilk-fb-saphirus-1-f3650bcbc80c0752c217786098603148-640-0.webp",
     "featured": false,
-    "family": "amaderado",
-    "familyLabel": "Amaderado",
-    "description": "Experimenta el encantador aroma Textil Woody &amp; Buzz Lightyear. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Difusor buttermilk 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
     "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
       "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
       "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
     }
   },
   {
-    "id": "sheru-335447020",
-    "name": "Textil Stitch &amp; Ángel",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
+    "id": "sheru-343578832",
+    "name": "Difusor amanecer citríco 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
     "price": 0,
     "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-stitch-y-angel-76353377fee2afb55917750688070260-640-0.webp",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-amanecer-citrico-fb-saphirus-color-1-9c5ec361d0c7a5487017786098025586-640-0.webp",
     "featured": false,
     "family": "fresco",
     "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Textil Stitch &amp; Ángel. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
-    "notes": {
-      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
-      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
-      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
-    }
-  },
-  {
-    "id": "sheru-335447201",
-    "name": "Textil Stitch",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
-    "price": 0,
-    "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-stitch-e2db717e0ae228772817750688352994-640-0.webp",
-    "featured": false,
-    "family": "fresco",
-    "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Textil Stitch. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "description": "Experimenta el encantador aroma Difusor amanecer citríco 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
     "notes": {
       "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
       "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
@@ -241,17 +61,17 @@ const PRODUCTS = [
     }
   },
   {
-    "id": "sheru-335447430",
-    "name": "Textil Marvel Spiderman",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
+    "id": "sheru-343578554",
+    "name": "Difusor frutas exóticas 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
     "price": 0,
     "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-spiderman-d8838eb2a983f029d417750688884391-640-0.webp",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-frutas-exoticas-fb-saphirus-color-1-5899dc5df41d1d7a7717786097796651-640-0.webp",
     "featured": false,
     "family": "fresco",
     "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Textil Marvel Spiderman. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "description": "Experimenta el encantador aroma Difusor frutas exóticas 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
     "notes": {
       "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
       "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
@@ -259,17 +79,71 @@ const PRODUCTS = [
     }
   },
   {
-    "id": "sheru-335447579",
-    "name": "Textil Star Wars R2D2",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
+    "id": "sheru-343578427",
+    "name": "Difusor corazón de moras 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
     "price": 0,
     "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-r2d2-4d605195c2a77cafa317750689340384-640-0.webp",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-corazon-moras-fb-saphirus-color-1-5cdd79c2d2b38bcf2717786097431194-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Difusor corazón de moras 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343577903",
+    "name": "Difusor honey elixir 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/https___academia-saphirus-com-ar_wp-content_uploads_2026_04_20260429-difusor-mini-honey-elixir-fb-saphirus-color-1024x1024-7da47c179be2508ddf17786096765299-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Difusor honey elixir 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343577661",
+    "name": "Difusor bomba tropical 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-bomba-tropical-fb-saphirus-color-1-e25fdca6e03db3033817786096373784-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Difusor bomba tropical 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343577501",
+    "name": "Difusor jardín marino 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-jardin-marino-fb-saphirus-color-1-9e277e4a5ff889428517786096065371-640-0.webp",
     "featured": false,
     "family": "fresco",
     "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Textil Star Wars R2D2. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "description": "Experimenta el encantador aroma Difusor jardín marino 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
     "notes": {
       "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
       "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
@@ -277,17 +151,143 @@ const PRODUCTS = [
     }
   },
   {
-    "id": "sheru-335447724",
-    "name": "Textil Disney Princesa",
-    "category": "textiles",
-    "categoryLabel": "Aromatizante Textil",
+    "id": "sheru-343577273",
+    "name": "Difusor vainilla caramel 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
     "price": 0,
     "size": "",
-    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-princesa-1016a4a3549f78c73c17750689619318-640-0.webp",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-vanilla-caramel-fb-saphirus-1-2d31550b97f1e987bf17786095550556-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Difusor vainilla caramel 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343576967",
+    "name": "Difusor sweet bubble 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-sweet-bubble-fb-saphirus-color-1-ea6b975142d512ff0217786095157473-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Difusor sweet bubble 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343576641",
+    "name": "Difusor strawberry and roses 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-strawberry-and-roses-fb-saphirus-color-1-dfb403485639af198817786094712207-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Difusor strawberry and roses 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343576352",
+    "name": "Difusor brisa floral 60ml",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260429-difusor-mini-brisa-floral-fb-saphirus-color-1-67df500f6ca953238617786093442463-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Difusor brisa floral 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343560928",
+    "name": "Desengrasante 500ml",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251016-desengrasante-shiny-2-01kbdk7dgtdq5c6y86c90fjksd-b43e4bc57bb40afc4c17786053910095-640-0.webp",
     "featured": false,
     "family": "fresco",
     "familyLabel": "Fresco/Herbal",
-    "description": "Experimenta el encantador aroma Textil Disney Princesa. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "description": "Experimenta el encantador aroma Desengrasante 500ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-343560748",
+    "name": "Limpiavidrios 500ml",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251016-limpiavidrios-shiny-4-700x700-01kb0s56a9zss0qtxa5qex6v91-23bbda96da6d41f11817786053381645-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Limpiavidrios 500ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-337190162",
+    "name": "Limpiador Líquido Flores Delicadas",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260226-limpiador-liquido-flores-delicadas-shiny-73940b3df4aa90a49e17758379384388-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Limpiador Líquido Flores Delicadas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-337190004",
+    "name": "Limpiador Líquido Triunfo Oceánico",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20260226-limpiador-liquido-triunfo-oceanico-shiny-bdb037b11a38d57f9e17758378920520-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Limpiador Líquido Triunfo Oceánico. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
     "notes": {
       "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
       "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
@@ -864,6 +864,276 @@ const PRODUCTS = [
     "family": "fresco",
     "familyLabel": "Fresco/Herbal",
     "description": "Experimenta el encantador aroma Textil Moana. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335447724",
+    "name": "Textil Disney Princesa",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-princesa-1016a4a3549f78c73c17750689619318-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Disney Princesa. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335447579",
+    "name": "Textil Star Wars R2D2",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-r2d2-4d605195c2a77cafa317750689340384-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Star Wars R2D2. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335447430",
+    "name": "Textil Marvel Spiderman",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-spiderman-d8838eb2a983f029d417750688884391-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Marvel Spiderman. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335447201",
+    "name": "Textil Stitch",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-stitch-e2db717e0ae228772817750688352994-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Stitch. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335447020",
+    "name": "Textil Stitch &amp; Ángel",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-stitch-y-angel-76353377fee2afb55917750688070260-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Stitch &amp; Ángel. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335446860",
+    "name": "Textil Woody &amp; Buzz Lightyear",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-woody-buzz-182c71a073be46e96117750687751111-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Textil Woody &amp; Buzz Lightyear. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335446714",
+    "name": "Textil Woody &amp; Jessie",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-woody-y-jessie-20898b3273161542b817750687434911-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Textil Woody &amp; Jessie. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335446572",
+    "name": "Textil Ángel",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-angel-0a3c31be3a7a1020b417750687073740-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Ángel. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335446392",
+    "name": "Textil Rayo Mcqueen",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-cars-0e6417b9346442fd0017750686736943-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Rayo Mcqueen. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335446066",
+    "name": "Textil Star Wars Darth Vader",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251125-textil-disney-darth-vader-b2e65e83c8051d302c17750685735561-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Textil Star Wars Darth Vader. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335445194",
+    "name": "Mickey peluche Disney",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-mickey-saphirus-fb_2_11zon-8317a5681a118198a717750684310289-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Mickey peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335445086",
+    "name": "Minnie peluche Disney",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-minnie-saphirus-fb_3_11zon-3973ef1166e303dbf217750683913136-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Minnie peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335444916",
+    "name": "Olaf peluche Disney",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-olaf-saphirus-fb_4_11zon-829b62d51489a8abb617750683676863-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Olaf peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335444562",
+    "name": "Stitch peluche Disney",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-stitch-saphirus-fb_5_11zon-f25a7d403b05c055f717750682931618-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Stitch peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-335444399",
+    "name": "Lotso peluche Disney",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20251203-peluches-lotso-saphirus-fb_1_11zon-4254fe34d7cb00631d17750682509657-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Lotso peluche Disney. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
     "notes": {
       "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
       "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
@@ -11254,6 +11524,2814 @@ const PRODUCTS = [
       "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
       "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
       "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-201508263",
+    "name": "Aceite para Hornillos Frutilla",
+    "category": "aceites",
+    "categoryLabel": "Aceites Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/aceite-para-hornillos-saphirus-frutilla-5d0017400d17b7b61717083466276492-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Aceite para Hornillos Frutilla. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Aceite para Hornillos Frutilla.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
+    }
+  },
+  {
+    "id": "sheru-201508341",
+    "name": "Aceite para Hornillos Rosas",
+    "category": "aceites",
+    "categoryLabel": "Aceites Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/aceite-para-hornillos-saphirus-rosas-d2688a46b48a5bc87617083467042133-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Aceite para Hornillos Rosas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Aceite para Hornillos Rosas.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
+    }
+  },
+  {
+    "id": "sheru-201518082",
+    "name": "Pack Primaveral",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/saphirus-textiles-pack-primaveral-1-18676d3fe3a5095ce117083506506081-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Pack Primaveral. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-201701800",
+    "name": "Textil Pure XS",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/saphirus-textil-xs-1-34c2f9d9961c0b9caf17084534695153-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Pure XS. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-205131379",
+    "name": "Difusor Bad Man",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/difusor-saphirus-bad-man-fondo-blanco-c841d8bf74e7bc666117107676330639-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Difusor Bad Man. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-205131571",
+    "name": "Difusor Clean Cotton",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/difusor-saphirus-clean-cotton-fondo-blanco-a09832d3a42f16415517107676852654-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Difusor Clean Cotton. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-206274200",
+    "name": "Perfume Mini 518 – SCAN",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/518-scan-milano-sf-d422e3e7f0c46701a517114680639584-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Mini 518 – SCAN. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-206274312",
+    "name": "Perfume Mini 519 – MWAY",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/519-mway-milano-sf-08563653412efff3e217114681138696-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Mini 519 – MWAY. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-206274411",
+    "name": "Perfume Mini 213 – PHANT",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/213-phant-milano-sf-dd3068835633fd6b2a17114681595501-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Mini 213 – PHANT. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-208156451",
+    "name": "Perfume Mini 212 – SAUV",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/212-sauv-milano-sf-1-2140dd6714407bc77b17127627882078-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Mini 212 – SAUV. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Pimienta de Sichuan, bergamota de Calabria y pimienta.",
+      "corazon": "Lavanda, geranio, pimienta rosa y elemí.",
+      "fondo": "Ambroxan, cedro y ládano."
+    }
+  },
+  {
+    "id": "sheru-208791116",
+    "name": "Equipo Analógico Grey con toque lateral – Linea Deco",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240415-equipo-deco-grey-nblct-saphirus-053681da3202985ffa17131949752186-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Equipo Analógico Grey con toque lateral – Linea Deco. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-208791318",
+    "name": "Equipo Analógico Rose con toque lateral – Linea Deco",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240415-equipo-deco-soft-rose-saphirus-5db07c2d8149e5b24617131950523826-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Equipo Analógico Rose con toque lateral – Linea Deco. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-214582927",
+    "name": "Aceite para Hornillos Cedro",
+    "category": "aceites",
+    "categoryLabel": "Aceites Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240523-ambar-aceite-hornillo-cedro-6ac93e53d780e86e4417169025115531-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Aceite para Hornillos Cedro. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Aceite para Hornillos Cedro.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
+    }
+  },
+  {
+    "id": "sheru-214583133",
+    "name": "Aceite para Hornillos Ruda y Romero",
+    "category": "aceites",
+    "categoryLabel": "Aceites Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240523-ambar-aceite-hornillo-ruda-y-romero-870d21b2f3ce79a81b17169025719607-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Aceite para Hornillos Ruda y Romero. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Aceite para Hornillos Ruda y Romero.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
+    }
+  },
+  {
+    "id": "sheru-218139496",
+    "name": "Difusor Lima Limón",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240618-difusor-lima-limon-saphirus-c9e7a85935d25ccc3517192394366634-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Difusor Lima Limón. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-218139672",
+    "name": "Difusor Melocotón Blanco",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240618-difusor-melocoton-blanco-saphirus-b886fe332d8091da0517192394882448-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Difusor Melocotón Blanco. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259550918",
+    "name": "Difusor Pétalos de Orquídeas",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240708-difusor-aromatico-petalos-de-orquideas-saphirus-df01cadabce588007a17418058282149-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Difusor Pétalos de Orquídeas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259551411",
+    "name": "Difusor Lavanda Vainilla",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240708-difusor-aromatico-lavanda-vainilla-saphirus-1-541622a226e09a816317418060080576-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Difusor Lavanda Vainilla. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259552120",
+    "name": "Difusor Bergamota &amp; Cedro",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240930-difusor-bergamota-cedro-2cf5c6c73ea189f3b717418061505677-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Difusor Bergamota &amp; Cedro. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259552373",
+    "name": "Difusor Cookies &amp; Cream",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250204-difusor-cookies-cream-sf-saphirus-dddd44ab4bb303877a17418061977169-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Difusor Cookies &amp; Cream. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259552576",
+    "name": "Difusor Sandía Pepino",
+    "category": "difusores",
+    "categoryLabel": "Difusor de Aromas",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250204-difusor-sandia-pepino-sf-saphirus-1-91d263cbdb7d645a7917418062435578-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Difusor Sandía Pepino. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259553096",
+    "name": "Aerosol Wanted",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241030-aerosol-wanted-saphirus-9ec6367a11e7a7a28017418063423990-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Aerosol Wanted. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259553365",
+    "name": "Aerosol Peonias y Cedro",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241030-aerosol-peonias-y-cedro-saphirus-812ce9ff5b7099bd1817418063860323-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Aerosol Peonias y Cedro. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259553808",
+    "name": "Aerosol Mango",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250107-aerosol-mango-saphirus-1a6bd4cca781f0484717418064508870-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Aerosol Mango. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259554188",
+    "name": "Aerosol Clean Cotton",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250107-aerosol-clean-cotton-saphirus-1-5d94b260dd61578d3d17418065446097-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Aerosol Clean Cotton. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259557421",
+    "name": "Textil Scandal Man",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/textil-scandal-man-saphirus-439b38446b881fab2617418072154041-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Scandal Man. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259557675",
+    "name": "Textil Black",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/textil-black-xs-saphirus-474be1f040ad8be15e17418072617271-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Black. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259558024",
+    "name": "Textil Scandal Fem",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240812-textil-scandal-fem-saphirus-1-377e863d17045b08a417418073373315-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Scandal Fem. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259558407",
+    "name": "Textil Peonias y Cedro",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240911-textil-peonias-y-cedro-saphirus-1-079b0bd334ee98266e17418074332014-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Textil Peonias y Cedro. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259558684",
+    "name": "Textil Fama",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240812-textil-fama-saphirus-611feb4b030cac2e3417418075030746-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Fama. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259558912",
+    "name": "Textil Fresias y Bergamota",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240911-textil-fresias-y-bergamota-saphirus-2fc594109edfb9ec4517418075602503-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Textil Fresias y Bergamota. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259559101",
+    "name": "Textil Bergamota &amp; Cedro",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240930-aromatizador-textil-bergamota-cedro-bc9a6b67dcbbc2158217418076009631-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Textil Bergamota &amp; Cedro. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259559370",
+    "name": "Textil Salvaje",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-textil-salvaje-saphirus-62bd0ce6ab92d72aee17418076792492-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Salvaje. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259559563",
+    "name": "Textil Good Woman",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-textil-good-woman-saphirus-2d8deac4ae0e937f6517418077202225-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Good Woman. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259559732",
+    "name": "Textil Invicto Legend",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250218-textil-invicto-legend-sf-sapfirus-2b8dee92782b6c72b617418077626921-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Invicto Legend. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259559921",
+    "name": "Textil Breeze",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250218-textil-breeze-sf-saphirus-b681bfe65b692d555e17418078227157-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Breeze. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259561531",
+    "name": "Dispositivo Soft Rose + Repuesto Touch Pétalos Florales",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-compuesto-soft-rose-y-petalos-florales-saphirus-e28e9b592ffa8dae8f17418082299485-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Dispositivo Soft Rose + Repuesto Touch Pétalos Florales. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259561805",
+    "name": "Dispositivo White + Respuesto Touch Frutos Rojos",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-compuesto-white-y-frutos-rojos-saphirus-99d6ff2d90db76f01e17418082866798-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Dispositivo White + Respuesto Touch Frutos Rojos. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259562047",
+    "name": "Dispositivo Light Blue + Repuesto Touch Agua Marina",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-compuesto-light-blue-y-agua-marina-saphirus-cfe06b38eed29bbc1c17418083707779-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Dispositivo Light Blue + Repuesto Touch Agua Marina. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259562260",
+    "name": "Dispositivo Golden Sand + Repuesto Touch Mix Citrico",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-compuesto-golden-sand-y-mix-citricos-saphirus-89eff768837a6b97b217418084258119-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Dispositivo Golden Sand + Repuesto Touch Mix Citrico. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259562436",
+    "name": "Repuesto Touch Mix Citrico",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-individual-mix-citricos-saphirus-026ca9641c7156413d17418084749969-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Repuesto Touch Mix Citrico. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259562583",
+    "name": "Repuesto Touch Frutos Rojos",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-individual-frutos-rojos-saphirus-c0596b53ab233a3be417418085108733-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Repuesto Touch Frutos Rojos. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259562758",
+    "name": "Repuesto Touch Agua Marina",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-individual-agua-marina-saphirus-006692c66bdb0b72a317418085507455-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Repuesto Touch Agua Marina. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259562969",
+    "name": "Repuesto Touch Pétalos Florales",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240719-blister-individual-petalos-florales-saphirus-6026e873733f0f8f3d17418085978682-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Repuesto Touch Pétalos Florales. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259563819",
+    "name": "Holder Grey + Sensaciones Lavanda",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241226-sensaciones-lavanda-saphirus-c1d6323df04879db7917418087497274-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Holder Grey + Sensaciones Lavanda. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259564119",
+    "name": "Holder White + Sensaciones Bosque De Pinos",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241226-sensaciones-bosque-de-pinos-saphirus-c58ee0ecca88174b3917418088226618-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Holder White + Sensaciones Bosque De Pinos. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259564352",
+    "name": "Holder Clear + Sensaciones Brisa Marina",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241226-sensaciones-brisa-marina-saphirus-7e019ab3ace26d337217418088873985-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Holder Clear + Sensaciones Brisa Marina. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259564669",
+    "name": "Holder Golden Sand + Sensaciones Citrico",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241226-sensaciones-citrico-saphirus-c5b4e0d2592f7b023617418089865510-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Holder Golden Sand + Sensaciones Citrico. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259565000",
+    "name": "Bolsas Ecológicas Ondas",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240826-bolsa-ecologica-curvas-saphirus-post-eff1fd31394f86346a17418090544365-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Bolsas Ecológicas Ondas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259565216",
+    "name": "Limpiador Liquido Mix Cítrico",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240920-shiny-limpiador-liquido-mix-citrico-be8a378eb6d9df5dd717418091067413-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Limpiador Liquido Mix Cítrico. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259565516",
+    "name": "Limpiador Liquido Lavanda",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240920-shiny-limpiador-liquido-lavanda-fcfe5f6ebeff8c690917418091708394-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Limpiador Liquido Lavanda. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259565785",
+    "name": "Limpiador Liquido Marina",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240920-shiny-limpiador-liquido-marina-0ef413856ba10026ce17418092864332-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Limpiador Liquido Marina. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259565981",
+    "name": "Limpiador Liquido Frutos Rojos",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240920-shiny-limpiador-liquido-frutos-rojos-8c48ca86d2e238f8cc17418093350946-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Limpiador Liquido Frutos Rojos. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259566892",
+    "name": "Limpiador Líquido Tropical",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250127-limpiador-tropical-shiny-saphirus-36645d71ecc8ee20c517418096018024-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Limpiador Líquido Tropical. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259567111",
+    "name": "Limpiador Líquido Pétalos Florales",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250127-limpiador-petalos-florales-shiny-saphirus-a41a08273ae1fbea0c17418096583169-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Limpiador Líquido Pétalos Florales. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259567455",
+    "name": "Repelente Spray Extra Duración 60ml",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-repelente-pet60ml-deet-25-post-saphirus-red-on-1-4b203a5ca53dd1bd9e17418097497058-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Repelente Spray Extra Duración 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259567622",
+    "name": "Repelente Spray 60ml",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-repelente-pet60ml-deet-15-post-saphirus-red-on-c9da5e13348b74651917418097874364-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Repelente Spray 60ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259567726",
+    "name": "Repelente Spray Extra Duración 200ml",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-repelente-spray-200ml-deet-25-post-saphirus-red-on-5fdfdbef8a2668426f17418098149573-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Repelente Spray Extra Duración 200ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259567844",
+    "name": "Repelente Spray 200ml",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-repelente-spray-200ml-deet-15-post-saphirus-red-on-b6c932095aabfe0a6f17418098455590-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Repelente Spray 200ml. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259568010",
+    "name": "Repelente Aerosol Extra Duración",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-repelente-aerosol-131g-deet25-post-saphirus-red-on-1-573c8d3be657cc1fe017418098902426-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Repelente Aerosol Extra Duración. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259568115",
+    "name": "Repelente Aerosol",
+    "category": "aerosoles",
+    "categoryLabel": "Aerosol Ambiental",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20241210-repelente-aerosol-131g-deet15-post-saphirus-red-on-1-4248c355d05dc4b78617418099112870-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Repelente Aerosol. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-259568758",
+    "name": "Lustramuebles",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20240920-shiny-lustramueble-original-ca1cb4d5c82657b2ee17418100348422-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Lustramuebles. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285586394",
+    "name": "Himalaya Bamboo",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-bamboo-himalaya-1-74cc446cffe9f0740d17543343894805-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Himalaya Bamboo. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285587076",
+    "name": "Himalaya Coco Vai",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-coco-vai-himalaya-1-d1c0fedac4d526b54c17543346033016-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Himalaya Coco Vai. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285701359",
+    "name": "Himalaya Cony",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-cony-himalaya-1-b426f29e64c9ae531717543980188486-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Himalaya Cony. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285701891",
+    "name": "Himalaya Flores Blancas",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-flores-blancas-himalaya-1-1bd95ec347aa45c49e17543981974185-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Himalaya Flores Blancas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285702322",
+    "name": "Himalaya Frutos Patagónicos",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-frutos-patagonicos-himalaya-1-c51eeb1c824d93bec017543983169489-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Himalaya Frutos Patagónicos. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285702829",
+    "name": "Himalaya Lavanda",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-lavanda-himalaya-1-0f5179c2a31fc008eb17543984404252-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Himalaya Lavanda. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285702959",
+    "name": "Himalaya Limón",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-limon-himalaya-1-63695c810f35b2160317543984922053-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Himalaya Limón. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285703021",
+    "name": "Himalaya Linah",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-linah-himalaya-1-09ca787319570995a517543985326485-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Himalaya Linah. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285703083",
+    "name": "Himalaya Rocío",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-rocio-himalaya-1-d4c43c23628569002617543985723398-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Himalaya Rocío. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285703141",
+    "name": "Himalaya Uva",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-uva-1-43c905b0b883e5152817543986111826-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Himalaya Uva. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285703675",
+    "name": "Hierbas Clavo de Olor",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-clavo-de-olor-hierbas-1-1-682e6c4e4c734cd38717543988911889-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Hierbas Clavo de Olor. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285703886",
+    "name": "Hierbas Gardenia y Caléndula",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-gardenia-y-calendula-hierbas-1-1-f2f913704cf2e189e417543989838260-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Hierbas Gardenia y Caléndula. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285704123",
+    "name": "Hierbas Jazmín y rosas",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-jazmin-y-rosas-hierbas-1-1-55e78ab1734d4bd5f517543990839553-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Hierbas Jazmín y rosas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285704239",
+    "name": "Hierbas Lavanda y rosas",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-lavanda-y-rosas-hierbas-1-dd30c359cd6a8dd15d17543991406317-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Hierbas Lavanda y rosas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285704318",
+    "name": "Hierbas Magnolias",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-magnolias-hierbas-1-7aea61cbe8307c2a7517543991780231-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Hierbas Magnolias. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285704413",
+    "name": "Hierbas Palo Santo y Sándalo",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-palo-santo-y-sandalo-hierbas-1-1-f2df6317ddf05ce7e917543992355534-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Hierbas Palo Santo y Sándalo. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285704585",
+    "name": "Hierbas Rosas",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-rosas-hierbas-1-1-c251520bcc4e5de97417543993385465-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Hierbas Rosas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285704797",
+    "name": "Hierbas Té verde y Champa",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250717-sahumerio-te-verde-y-champa-hierbas-1-dad12407ee2e6502d517543993977099-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Hierbas Té verde y Champa. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285706426",
+    "name": "Perfume Nova",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-nova-femme-sf-saphirusparfum-54334a33c899684cdf17543997063552-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Nova. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285706620",
+    "name": "Perfume Olympic",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-olympic-femme-sf-saphirusparfum-013aba1062f020c3fd17543997890788-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Olympic. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285706733",
+    "name": "Perfume CK One",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250704-ck-one-unisex-saphirus-parfum-190bbb44352af080a217543998426692-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume CK One. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285706837",
+    "name": "Perfume Scandal Fem",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-scandalem-femme-sf-saphirusparfum-c52a8f7e8b6dab63b617543998964139-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Scandal Fem. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285707108",
+    "name": "Perfume Y",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-y-homme-sf-saphirusparfum-90795f648b25fb027a17544000190086-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Y. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285707207",
+    "name": "Perfume Pure XS Fem",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-pure-xs-fem-femme-sf-saphirusparfum-2f270da819685ebe4717544000719290-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Pure XS Fem. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285707299",
+    "name": "Perfume Invicto Legend",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-invicto-legend-homme-sf-saphirusparfum-2464f820fc4d8e512817544001275150-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Invicto Legend. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285707415",
+    "name": "Perfume Polo",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-polo-homme-sf-saphirusparfum-1c0e55d29fe35c00e217544001707303-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Polo. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285707540",
+    "name": "Perfume Lady",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-lady-femme-sf-saphirusparfum-152d3228be782cb65c17544002235788-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Lady. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285707636",
+    "name": "Perfume Good Woman",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-good-woman-femme-sf-saphirusparfum-9bf7e98184ff74c3c517544002757378-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Good Woman. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285707779",
+    "name": "Perfume Amor",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-amor-femme-sf-saphirusparfum-3cf977c960b60f259617544003225236-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Amor. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285708021",
+    "name": "Perfume Salvaje",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-salvaje-homme-sf-saphirusparfum-c941e15380baddb0ec17544004202321-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Salvaje. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285708074",
+    "name": "Perfume Faren",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-faren-homme-sf-saphirusparfum-ac08f9576255cc282e17544004642493-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Faren. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285708141",
+    "name": "Perfume Male",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-male-homme-sf-saphirusparfum-57edf626df0bf896ff17544005046682-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Male. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285708262",
+    "name": "Perfume C Water",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-c-water-homme-sf-saphirusparfum-32241eb0f4e045bd0217544005580026-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume C Water. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285708314",
+    "name": "Perfume Flowers",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-flowers-femme-sf-saphirusparfum-dc88e3d22f9d709e7a17544005951412-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Flowers. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285708395",
+    "name": "Perfume Blue",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-blue-femme-sf-saphirusparfum-f8ec8b28e152239c7e17544006287246-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Blue. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285708578",
+    "name": "Perfume Opium",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-opium-femme-sf-saphirusparfum-1a3cf2938af763ba4717544007095561-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Opium. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285709283",
+    "name": "Perfume CH Man",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-ch-man-homme-sf-saphirusparfum-0f93db240984bc127317544007492146-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume CH Man. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285709401",
+    "name": "Perfume Pure XS Man",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-pure-xs-man-homme-sf-saphirusparfum-112ecd229795af555917544010114375-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Pure XS Man. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285709471",
+    "name": "Perfume Invicto",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-invicto-homme-sf-saphirusparfum-df2279af62fb084c2f17544010526799-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Invicto. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285709687",
+    "name": "Perfume Scandal Man",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-scandal-man-homme-sf-saphirusparfum-3d719b65c592bf03f217544011235551-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Scandal Man. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285709756",
+    "name": "Perfume Vida Bella",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-vida-bella-femme-sf-saphirusparfum-0a99bb64d6e7f2339317544011570439-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Vida Bella. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Grosellas negras y pera.",
+      "corazon": "Iris, jazmín y flor de azahar del naranjo.",
+      "fondo": "Pranilé, vainilla, pachulí y haba tonka."
+    }
+  },
+  {
+    "id": "sheru-285709836",
+    "name": "Perfume Divina",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-divina-femme-sf-saphirusparfum-0617f1318077ea84c017544011930927-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Divina. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285709957",
+    "name": "Perfume Phant",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-phant-homme-sf-saphirusparfum-4711b1b2b8f9b3338f17544012310319-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Phant. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710056",
+    "name": "Perfume N°5",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-n5-femme-sf-saphirusparfum-75f66f74644b19ba9117544012687045-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume N°5. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710178",
+    "name": "Perfume 212 Heroes Fem",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-heroes-fem-femme-sf-saphirusparfum-760352ef07c4fcb33e17544013142994-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 212 Heroes Fem. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710295",
+    "name": "Perfume Jador",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-jador-femme-sf-saphirusparfum-d0a478a8804c473fb317544013604324-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Jador. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710406",
+    "name": "Perfume Bad Man",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-bad-man-homme-sf-saphirusparfum-5055855af434fa1ac817544014038042-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Bad Man. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710515",
+    "name": "Perfume Very Good Woman",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-very-good-woman-femme-sf-saphirusparfum-1f0894353ebe897d7617544014409384-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Very Good Woman. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710670",
+    "name": "Perfume Bad Man Cobalt",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-bad-man-cobalt-homme-sf-saphirusparfum-ebb04465ae6b561ca017544014826410-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Bad Man Cobalt. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710788",
+    "name": "Perfume 212 NYC",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-212-nyc-femme-sf-saphirusparfum-1cb3ba296e3189303417544015204560-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 212 NYC. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710892",
+    "name": "Perfume Idol",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-idol-femme-sf-saphirusparfum-6c7a325896397db18d17544015634854-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Idol. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285710994",
+    "name": "Perfume Wanted",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-wanted-homme-sf-saphirusparfum-3389507986728b657c17544016015149-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Wanted. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285711104",
+    "name": "Perfume Fama",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-fama-femme-sf-saphirusparfum-9346073d27f8e2ac0617544016408175-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Fama. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285711257",
+    "name": "Perfume One Million",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-one-million-homme-sf-saphirusparfum-0ce780cb3fadf7ad2417544016761358-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume One Million. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Mandarina sanguínea, toronja (pomelo) y menta.",
+      "corazon": "Canela, notas especiadas y rosa.",
+      "fondo": "Cuero, notas amaderadas, ámbar y pachulí hindú."
+    }
+  },
+  {
+    "id": "sheru-285711364",
+    "name": "Perfume Si",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-si-femme-sf-saphirusparfum-cf9c97097dc982bcd317544017279418-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume Si. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285711488",
+    "name": "Perfume M Way",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250626-perfumes-m-way-femme-sf-saphirusparfum-1d6c4a3f2c45bb148417544017653769-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume M Way. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285712386",
+    "name": "Limpiador Líquido Bebé",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250507-limpiador-liquido-bebe-shiny-05e84d3138d5f3345a17544020783990-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Limpiador Líquido Bebé. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-285712556",
+    "name": "Limpiador Líquido Bamboo",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250507-limpiador-liquido-bamboo-shiny-202e78adf4820fd7c417544021290165-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Limpiador Líquido Bamboo. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-287535739",
+    "name": "Textil Pistacho Caramel",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250804-textil-pistacho-caramel-sf-saphirus-min-d10534cc6850f40a2917551778235272-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Textil Pistacho Caramel. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-287535997",
+    "name": "Textil Erba",
+    "category": "textiles",
+    "categoryLabel": "Aromatizante Textil",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/20250804-textil-erba-sf-saphirus-min-a240e3846e5b7c84e917551778795341-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Textil Erba. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-182178446",
+    "name": "Antihumedad 145g",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/anthumedad-foto-producto-145-1-34238113156ee6cd2b17086290476205-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Antihumedad 145g. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-182297512",
+    "name": "Lapicera Capri",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/bia01247-scaled-1-430x4301-228303f01ada3a9c8c16939228638332-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Lapicera Capri. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-182297701",
+    "name": "Vaso Termico Blanco Mugg 02",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/bia01348-scaled-11-f9abdb6fdf3dcd5a0416939229997773-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Vaso Termico Blanco Mugg 02. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-182297848",
+    "name": "Vaso Termico Azul Mugg 01",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/bia01356-scaled-11-088cfae3b02f49f06d16939230798751-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Vaso Termico Azul Mugg 01. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-182351818",
+    "name": "Sahumerios Fancy Bouquet",
+    "category": "sahumerios",
+    "categoryLabel": "Sahumerios Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/sahumerios-fancybouquet-430x4301-38af3be7f0c050ec0416939463740819-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Sahumerios Fancy Bouquet. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Sahumerios Fancy Bouquet.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
+    }
+  },
+  {
+    "id": "sheru-182352293",
+    "name": "Sahumerios Palo Santo",
+    "category": "sahumerios",
+    "categoryLabel": "Sahumerios Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/sahumerios-palosanto-430x4301-858e917904c037769016939465813197-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Sahumerios Palo Santo. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Sahumerios Palo Santo.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
+    }
+  },
+  {
+    "id": "sheru-182352760",
+    "name": "Sahumerios Vainilla",
+    "category": "sahumerios",
+    "categoryLabel": "Sahumerios Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/sahumerios-vainilla-430x4301-f1fb08f97c123db81116939467689403-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Sahumerios Vainilla. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Sahumerios Vainilla.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
+    }
+  },
+  {
+    "id": "sheru-187504844",
+    "name": "Sensaciones Bosque de Pinos",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/sensaciones-bosquedepinos-1-1e8976f34741e35b8516977244944124-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Sensaciones Bosque de Pinos. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia amaderado.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-187505842",
+    "name": "Sensaciones Vainilla",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/sensaciones-vainilla-5035a2de101f9b64b316977264240242-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Sensaciones Vainilla. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-187506010",
+    "name": "Sensaciones Orange",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/sensaciones-orange-55f6139dc0ce02454f169772650618881-278608bd8ac53f9a8616977265361081-50-0.jpg",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Sensaciones Orange. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191676242",
+    "name": "Air Cool Chicle",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/1o3izmmyw3tq0ne1gjaqnkpk7txq3vjcfahjcro3-1-ef8085e8fb1703089417005973920562-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Air Cool Chicle. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191676740",
+    "name": "Air Cool Acqua",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/1ova3o26hl4h9ifmgkzjhlna5s9eymqljccmzs4u-1-1c64b9826fe66ca02217005975107952-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Air Cool Acqua. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191677432",
+    "name": "Air Cool Uva",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/6esiexcmiqglgvdt3m2vqidbhyri2ckhqpkook1n-1-542591b94ed44c766617005976634701-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Air Cool Uva. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191679210",
+    "name": "Air Cool Limón",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/8r1alkpdb5xefb9ubnesfzimmwhol1581slgucyx-1-ff33f34bdb48c783b617005981036482-640-0.webp",
+    "featured": false,
+    "family": "citrico",
+    "familyLabel": "Cítrico",
+    "description": "Experimenta el encantador aroma Air Cool Limón. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia cítrico.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191679561",
+    "name": "Air Cool Frutos Rojos",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/aircool_frutosrojos-dfaa2d8eac7b90b39217005981152407-640-0.webp",
+    "featured": false,
+    "family": "frutal",
+    "familyLabel": "Frutal",
+    "description": "Experimenta el encantador aroma Air Cool Frutos Rojos. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia frutal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191679658",
+    "name": "Air Cool Coco",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/cmwyhibdoktzzkuauycar3fcdnlekspn2so73f19-1-7c0c9e25c608e82a8117005981547557-640-0.webp",
+    "featured": false,
+    "family": "dulce",
+    "familyLabel": "Dulce/Gourmet",
+    "description": "Experimenta el encantador aroma Air Cool Coco. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia dulce/gourmet.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191679899",
+    "name": "Air Cool Bamboo",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/givz38evyedum6u4sefppej64mfuxbucqmncmzoe-1-1c7ce213a6a2c735d517005982308040-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Air Cool Bamboo. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191680258",
+    "name": "Air Cool Flores Blancas",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/gxxvziiltqdcfd8sstjowarhgiulorvfhrsejcgv-1-8cd2ec26cda84c2f9417005983922057-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Air Cool Flores Blancas. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191680376",
+    "name": "Air Cool Lavanda",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/qmzll57ubaff0wfroyvwt1f8dsllk6ngdytfckv0-1-99aa8b9a03e7da861217005984421469-640-0.webp",
+    "featured": false,
+    "family": "floral",
+    "familyLabel": "Floral",
+    "description": "Experimenta el encantador aroma Air Cool Lavanda. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia floral.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191753806",
+    "name": "Perfume 204 - Invictus",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-204-inv-62da3554e47eeb74d317006611731209-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 204 - Invictus. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191754024",
+    "name": "Perfume 517 - Idole",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/517-idol-1200x1200-tienda-26bdc509c24fe90e3517006612449998-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 517 - Idole. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191754170",
+    "name": "Perfume 210 - Bad Boy",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/210-bd-boy-1200x1200-tienda-f8f5d770aab177b9dd17006613341929-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 210 - Bad Boy. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191754357",
+    "name": "Perfume 209 - Pure XS Men",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-209-pxshomme-b29ae1ccbe68cbe4b317006614100559-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 209 - Pure XS Men. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191757191",
+    "name": "Perfume 515 - Pure XS Fem",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-515-pxs-bc5fff7c7a10e3d1af17006617654556-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 515 - Pure XS Fem. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191757530",
+    "name": "Perfume 513 - SI",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-513-si-3e8108a75fd7708cf817006622528787-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 513 - SI. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191758305",
+    "name": "Perfume 206 - Polo Green",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-206-plo-7654f4f0ef7108fc7f17006624192485-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 206 - Polo Green. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191758596",
+    "name": "Perfume 207 - Wanted",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-207-wtd-acbff8e1cbdb88213417006624864920-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 207 - Wanted. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191760268",
+    "name": "Perfume 509 - Flower",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-509-flw-4f6ac293d8ce83965917006625551568-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 509 - Flower. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191760469",
+    "name": "Perfume 508 - J´adore",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-508-jdr-7f9640f348cbcca85717006629125592-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 508 - J´adore. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191761426",
+    "name": "Perfume 507 - La Vie est Belle",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-507-vdb-b59137310bdf02af7617006632148832-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 507 - La Vie est Belle. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Grosellas negras y pera.",
+      "corazon": "Iris, jazmín y flor de azahar del naranjo.",
+      "fondo": "Pranilé, vainilla, pachulí y haba tonka."
+    }
+  },
+  {
+    "id": "sheru-191762464",
+    "name": "Perfume 504 - Olympea",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-504-olp-350d4372f2e93717dc17006634110676-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 504 - Olympea. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Jazmín de agua, mandarina verde y flor de jengibre.",
+      "corazon": "Vainilla salada y acordes marinos.",
+      "fondo": "Ámbar gris, madera de cachemira y sándalo."
+    }
+  },
+  {
+    "id": "sheru-191762708",
+    "name": "Perfume 205 - One Million",
+    "category": "perfumes",
+    "categoryLabel": "Perfumes Milano",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/perfume-205-oml-152e0c7052af281e8e17006636239225-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Perfume 205 - One Million. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Mandarina sanguínea, toronja (pomelo) y menta.",
+      "corazon": "Canela, notas especiadas y rosa.",
+      "fondo": "Cuero, notas amaderadas, ámbar y pachulí hindú."
+    }
+  },
+  {
+    "id": "sheru-191763244",
+    "name": "Agua Micelar",
+    "category": "otros",
+    "categoryLabel": "Otros",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/agua-micelar-061d93aaf54fd1c9d617006638652820-640-0.webp",
+    "featured": false,
+    "family": "fresco",
+    "familyLabel": "Fresco/Herbal",
+    "description": "Experimenta el encantador aroma Agua Micelar. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Acordes de salida vibrantes y característicos de la familia fresco/herbal.",
+      "corazon": "Cuerpo aromático equilibrado y elegante que define la personalidad del perfume.",
+      "fondo": "Fondo cálido, persistente y sofisticado de maderas o acordes suaves."
+    }
+  },
+  {
+    "id": "sheru-191779686",
+    "name": "Sahumerios Ambar Canela",
+    "category": "sahumerios",
+    "categoryLabel": "Sahumerios Saphirus",
+    "price": 0,
+    "size": "",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/593/083/products/ambar-sahumerios-canela-3-ba843aea1e257e916a17006682014165-640-0.webp",
+    "featured": false,
+    "family": "amaderado",
+    "familyLabel": "Amaderado",
+    "description": "Experimenta el encantador aroma Sahumerios Ambar Canela. Una fragancia de alta concentración seleccionada especialmente de la línea Saphirus / Milano para deleitar tus sentidos.",
+    "notes": {
+      "salida": "Notas aromáticas de salida que perfuman inmediatamente el ambiente.",
+      "corazon": "Esencia concentrada de Sahumerios Ambar Canela.",
+      "fondo": "Fondo agradable y de larga duración en tejidos o el aire."
     }
   }
 ];
